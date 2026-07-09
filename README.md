@@ -1,11 +1,11 @@
 # Transfernow Clone — White-Label File Sharing & Cloud Storage Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxtransfernow.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/transfernow-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/transfernow-clone/#pricing)
 [![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
 
-**MXDemo** is a production-ready, white-label Transfernow clone: a complete file-sharing & cloud-storage platform with upload, share, preview, and admin console — delivered with **100% source code ownership** in **6 working days**.
+**MXTransferNow** is a production-ready, white-label Transfernow clone: a complete file-sharing & cloud-storage platform with upload, share, preview, and admin console — delivered with **100% source code ownership** in **6 working days**.
 
 > 📦 **See it running before you talk to anyone.** Live upload app, web console, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/transfernow-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Mobile App | [mas.mimeld.com](https://mas.mimeld.com) | Upload, share, preview, secure link |
-| 🌐 Web Console | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full file management in browser |
+| 🌐 Web Console | [mxtransfernow.mimeld.com](https://mxtransfernow.mimeld.com) | Full file management in browser |
 | 📊 Analytics | [Solution page → Demo](https://miracuves.com/transfernow-clone#demo) | File views, geo, downloads |
 | 🛠️ Admin Dashboard | [Solution page → Demo](https://miracuves.com/transfernow-clone#demo) | Users, plans, abuse, storage |
 
@@ -29,10 +29,10 @@ Demo credentials for all environments: **[miracuves.com/transfernow-clone → De
 Most file-sharing scripts stop at "upload + share link." This platform ships with the features that actually run a file-sharing *business*:
 
 - **Up To 100GB Free Transfers** — large-file transfer with no signup needed — same conversion trick WeTransfer pioneered
-- **Secure Links + Expiry** — 
-- **Preview 200+ File Types** — every share link gets password, expiry, and watermark options — Dropbox Smart Workspace basics
-- **E-Signature Built In** — custom domain, logo, colors on every share page — what agencies need for client work
-- **White-Label Branding** — request signatures on PDFs, track signer progress, audit log — saves a SaaS subscription for clients
+- **Secure Links + Expiry** — every share link gets password, expiry, and watermark options — Dropbox Smart Workspace basics
+- **Preview 200+ File Types** — in-browser preview for documents, images, video, audio, code, CAD — what makes web upload useful
+- **E-Signature Built In** — request signatures on PDFs, track signer progress, audit log — saves a SaaS subscription for clients
+- **White-Label Branding** — custom domain, logo, colors on every share page — what agencies need for client work
 
 ## 📦 Core Features
 
@@ -106,9 +106,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Transfernow Clone
-{MX_NAME}         MXDemo
+{MX_NAME}         MXTransferNow
 {CATEGORY}        File Sharing & Cloud Storage Platform
-{DEMO_WEB}        mxdemo.mimeld.com
+{DEMO_WEB}        mxtransfernow.mimeld.com
 {PRICE}           $3,299
 {SLUG}            transfernow-clone
 {SOLUTION_URL}    https://miracuves.com/transfernow-clone/
