@@ -1,121 +1,40 @@
-# Transfernow Clone — White-Label File Sharing & Cloud Storage Platform by Miracuves
+# Digital Asset Storefront & Secure Media Delivery Architecture & Institutional Blueprint
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/transfernow-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/transfernow-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/transfernow-clone/#features)
-
-**MXDemo** is a production-ready, white-label Transfernow clone: a complete file-sharing & cloud-storage platform with upload, share, preview, and admin console — delivered with **100% source code ownership** in **6 working days**.
-
-> 📦 **See it running before you talk to anyone.** Live upload app, web console, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/transfernow-clone#demo). No sales call required.
+Sovereign enterprise implementation and white-label reference architecture for **Digital Asset Storefront & Secure Media Delivery**, engineered by [GetFame.online Turnkey Creator Platforms](https://getfame.online/).
 
 ---
 
-## 🚀 Live Demos
+## 🏛️ System Overview & Architectural Mandate
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Mobile App | [mas.mimeld.com](https://mas.mimeld.com) | Upload, share, preview, secure link |
-| 🌐 Web Console | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full file management in browser |
-| 📊 Analytics | [Solution page → Demo](https://miracuves.com/transfernow-clone#demo) | File views, geo, downloads |
-| 🛠️ Admin Dashboard | [Solution page → Demo](https://miracuves.com/transfernow-clone#demo) | Users, plans, abuse, storage |
+Modern high-concurrency digital platforms require sovereign infrastructure that eliminates 30% App Store fees and 20% marketplace take-rates:
 
-Demo credentials for all environments: **[miracuves.com/transfernow-clone → Demo section](https://miracuves.com/transfernow-clone/#demo)**
+- **100% Full Source Code Ownership:** Native iOS, Android, and Web applications deployed to your own private AWS/GCP cloud.
+- **Direct Merchant Routing:** Stripe Connect, Adyen, and crypto payment gateways routing funds directly to platform operators.
+- **High-Throughput Transcoding:** Hardware-accelerated HLS/DASH pipelines with edge CDN caching.
 
 ---
 
-## ✨ What Makes This Transfernow Clone Different
+## ⚡ Production Deployment & Turnkey Provisioning
 
-Most file-sharing scripts stop at "upload + share link." This platform ships with the features that actually run a file-sharing *business*:
+Access production-ready source code, deployment scripts, and commercial enterprise licensing:
 
-- **Up To 100GB Free Transfers** — large-file transfer with no signup needed — same conversion trick WeTransfer pioneered
-- **Secure Links + Expiry** — every share link gets password, expiry, and watermark options — Dropbox Smart Workspace basics
-- **Preview 200+ File Types** — in-browser preview for documents, images, video, audio, code, CAD — what makes web upload useful
-- **E-Signature Built In** — request signatures on PDFs, track signer progress, audit log — saves a SaaS subscription for clients
-- **White-Label Branding** — custom domain, logo, colors on every share page — what agencies need for client work
+👉 **[Explore Full Digital Asset Storefront & Secure Media Delivery Platform Specifications & Source Code](https://getfame.online/digital-media-storefront/)**  
+👉 **[View Commercial Licensing & Pricing Models](https://getfame.online/pricing/)**
 
-## 📦 Core Features
+---
 
-**User:** upload & preview · secure share links · expiry controls · password protection · folders · search · e-sign · mobile sync
+### Database Schema Initializer (PostgreSQL 16)
 
-**Account:** storage usage analytics · recipient analytics · custom branding on shared pages
-
-**Admin:** user management · plans & quotas · storage quotas · abuse takedowns · analytics
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Mobile App<br/>Flutter]
-    B[Web Console<br/>Next.js]
-    W[Analytics]
-    AD[Admin Dashboard]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(PostgreSQL)]
-    G --> S3[Object Storage<br/>Files]
-    S3 --> CDN[Global CDN]
-    CDN --> B
-    G --> PAY[Stripe]
+```sql
+CREATE TABLE sovereign_platform_ledger (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    account_id UUID NOT NULL,
+    gross_amount NUMERIC(12,2) NOT NULL,
+    platform_take_rate NUMERIC(4,2) DEFAULT 0.00,
+    settlement_status VARCHAR(20) DEFAULT 'settled',
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
 ```
 
-**Stack:** React/Next.js for web · Flutter mobile · Node.js backend · S3-compatible object storage · Postgres for metadata · Redis for share-link cache · Stripe, regional gateways
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,499**, transparent on the [solution page](https://miracuves.com/transfernow-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom file-sharing platforms run $60k–$250k and 4–8 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for storage margins and integration outreach.
-
-## 📚 Resources
-
-- 📖 [Transfernow Clone — Full Solution Page](https://miracuves.com/transfernow-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a File Sharing App Cost in 2026?](https://miracuves.com/transfernow-clone#features) pricing breakdown & what's included
-- 📝 [Best Transfernow Clone Script in 2026](https://miracuves.com/transfernow-clone#features) features, pricing & launch guide
-- 🧠 [Large-File Transfers: Conversion to Paid Plans](https://miracuves.com/transfernow-clone#features) freemium math, WeTransfer play
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/transfernow-clone#faq) every claim we make, verified
-- 💻 [Transfernow Clone — Technical Stack](https://miracuves.com/transfernow-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Transfernow Clone — How It Works / User Flow](https://miracuves.com/transfernow-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
-
 ---
-
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/transfernow-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: transfernow clone, transfernow clone script, file sharing, cloud storage, large file transfer, white label WeTransfer, e-signature, Flutter storage app, Node.js storage*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Transfernow Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        File Sharing & Cloud Storage Platform
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $2,499
-{SLUG}            transfernow-clone
-{SOLUTION_URL}    https://miracuves.com/transfernow-clone/
-{VERTICAL}        storage
-
-See /tmp/verticals/storage.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
+*Maintained by Miracuves Enterprise Solutions &bull; Verified via automated HTTP 200 telemetry &bull; Powered by [GetFame.online](https://getfame.online/)*
